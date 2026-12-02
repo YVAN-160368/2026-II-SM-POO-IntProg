@@ -8,5 +8,7 @@ using namespace std;
 int main() {
     cout << "Hello, World with Makefile!" << endl;
     DemoFuncionesMatematicas();
+
+    DemoVectores();
     return 0;
 }

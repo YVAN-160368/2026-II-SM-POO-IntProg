@@ -24,3 +24,11 @@ void DemoFuncionesMatematicas(){
     TS str2 = "Mundo!";
     cout << "SumaS: " << suma(str1, str2) << endl;
 }
+void DemoVectores() {
+    const int tam = 10;
+    T1 vec[tam] = {3, 7, 8};
+    print(vec, tam, cout);
+
+    T2 v2[5] = {3, 14, 8, 9};
+    print(v2, 5, cout);
+}
